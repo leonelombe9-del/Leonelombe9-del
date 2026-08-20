@@ -5,7 +5,7 @@ Sou profissional de TI focado em **Administração de Sistemas, Infraestrutura d
 
 - 📍 **Localização:** Moçambique
 - 💼 **LinkedIn:** [Leonel Ombe](https://www.linkedin.com/in/leonel-ombe-b9b481378)
-- 📞 **Contato / WhatsApp:** [+258 853637012](https://wa.me/258853637012)
+- 📞 **Contato / Chamada/Whatsapp:** [+258 853637012 e 873262826] 
 
 ---
 
